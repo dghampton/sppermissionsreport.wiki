@@ -1,7 +1,7 @@
 # Welcome to the sppermissionsreport wiki!
 
 ## Purpose
-SharePoint 2013 out of the box does not provide an easy way to view permissions for everything in a site collection. If you're doing development work (especially around the Search api's) that leverage SP permissions, then this can be a pain. This add-in is meant to give a quick, one-stop overview of the custom permissions on a Site Collection. In the future, it might be a good tool for site collection administrators to quickly review their sites for compliance.
+SharePoint 2013 out of the box does not provide an easy way to view permissions for everything in a site collection. If you're doing development work (especially around the Search api's) that leverages SP permissions, then it can be a pain to keep track of your test cases. This add-in is meant to give a quick, one-stop overview of the custom permissions on a Site Collection. In the future, it might be a good tool for site collection administrators to quickly review their sites for compliance.
 
 ## Technical details:
 This is a SharePoint 2013 provider hosted add-in that displays permissions reports for a SharePoint 2013 site collection. It was created using Visual Studio 2015.
@@ -18,5 +18,7 @@ The report to show all unique permissions for the site collection may be unreaso
 I'm sorry for the UI. The first draft of this was just to get the logic for the permissions report out there. In the next phase, I'll convert this to Web API and then use React for the front end. 
 
 I'll add csv export functionality soon.
+
+For convenience, I'll also add a link back to the site collection from which the app was launched.
 
 At some point in the future, I'll add more reports. Any suggestions on things that would useful are welcome.
